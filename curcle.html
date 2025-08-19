@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+.circle {
+  width: 20px;
+  height: 20px;
+  background-color: #06f112; /* any color you like */
+  border-radius: 50%;
+  border: 1px solid black;
+  position:absolute;
+  top:0;
+  left: 0;
+  pointer-events: none;
+}
+</style>
+<body>
+    <div class="circle"></div>
+
+   <script>
+        let circle = document.querySelector(".circle");
+        document.addEventListener("mousemove", function (e) { 
+            circle.style.left = e.clientX - 10 + "px";
+            circle.style.top = e.clientY - 10 + "px";
+            console.log("hello");
+        });
+    </script>
+</body>
+ 
+    
+</html>
